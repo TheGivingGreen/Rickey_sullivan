@@ -41,6 +41,7 @@ export default function Site({
   assets?: Record<string, string>;
 }) {
   const offline = !!assets.hero;
+  const base = offline ? "" : (process.env.NEXT_PUBLIC_BASE_PATH || "");
   const [page, setPage] = useState(initial),
     [menu, setMenu] = useState(false),
     [query, search] = useState(""),
@@ -54,10 +55,10 @@ export default function Site({
     profile = players.findIndex((p) => pathFor(p) === page),
     p = players[profile];
   const img = (key: string, alt: string, cls = "") => (
-    <img className={cls} alt={alt} src={assets[key] || "/" + key + ".webp"} />
+    <img className={cls} alt={alt} src={assets[key] || base + "/" + key + ".webp"} />
   );
   const href = (to: string) =>
-    offline ? "#/" + to : "/" + to + (to ? "/" : "");
+    offline ? "#/" + to : base + "/" + to + (to ? "/" : "");
   function change(to: string) {
     setPage(to);
     setMenu(false);
@@ -114,7 +115,7 @@ export default function Site({
     function sync() {
       let path = offline
         ? location.hash.slice(2)
-        : location.pathname.replace(/^\/|\/$/g, "");
+        : location.pathname.slice(base.length).replace(/^\/|\/$/g, "");
       change(routes.includes(path) ? path : "");
     }
     if (offline) sync();
@@ -499,7 +500,7 @@ export default function Site({
                 to visit Awendaw.
               </p>
               <p>
-                Private preview. This form creates a local draft only. Nothing
+                Preview. This form creates a local draft only. Nothing
                 is sent.
               </p>
             </div>

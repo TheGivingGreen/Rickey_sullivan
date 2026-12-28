@@ -13,3 +13,7 @@ Use Node.js 24. Run `npm ci`, then `npm run dev`. Open http://localhost:3000.
 - The inquiry form only creates a local draft. No form data is transmitted.
 
 Edit player entries in app/data.ts, page content in app/Site.tsx and styling in app/style.css. Images are in public/. Photographs remain the property of their respective owners.
+
+## GitHub Pages
+
+Build with `NEXT_PUBLIC_BASE_PATH=/Rickey_sullivan npm run build`. Publish the contents of `out/` including an empty `.nojekyll` on `gh-pages` at the repository root. Rebuild after source changes.
