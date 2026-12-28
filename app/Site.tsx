@@ -221,7 +221,7 @@ export default function Site({
     <div className="cards">
       {players
         .filter((a) =>
-          a.slice(0, 2).join(" ").toLowerCase().includes(query.toLowerCase()),
+          [...a.slice(0, 2), a[4]].join(" ").toLowerCase().includes(query.toLowerCase()),
         )
         .map((a, i) => (
           <article key={a[0]}>
@@ -237,7 +237,7 @@ export default function Site({
           </article>
         ))}
       {!players.some((a) =>
-        a.slice(0, 2).join(" ").toLowerCase().includes(query.toLowerCase()),
+        [...a.slice(0, 2), a[4]].join(" ").toLowerCase().includes(query.toLowerCase()),
       ) && <p>No matches. Try another name or school.</p>}
     </div>
   );
@@ -386,8 +386,8 @@ export default function Site({
             </div>
             <div>
               {img(p[2], p[0])}
-              <small>{p[3]} / @rickey_sullivan</small>
-              {link(pathFor(players[(profile + 1) % 3]), "Next player →")}
+              <small>{p[3]}{p[2] !== "miraya" && " / @rickey_sullivan"}</small>
+              {link(pathFor(players[(profile + 1) % players.length]), "Next player →")}
             </div>
           </section>
         )}

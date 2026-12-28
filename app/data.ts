@@ -48,6 +48,17 @@ export const players = [
     "https://www.instagram.com/p/CzyoxKBuiNA/",
     "Watch the lesson on Instagram",
   ],
+  [
+    "Miraya Lurie",
+    "James Madison signee",
+    "miraya",
+    "James Madison University / Signing Day",
+    "Bound for JMU",
+    "Miraya Lurie spent two years representing Team North Carolina in the U.S. National Development Program. The Raleigh golfer won both the PKBGT Open Championship and the Vicki DiSantis Junior Girls’ Championship.",
+    "In November 2026, the three-time All-State selection signed with James Madison. She’ll join the Dukes in Harrisonburg for the 2027–28 season.",
+    "https://jmusports.com/news/2026/11/11/womens-basketball-dukes-pick-up-two-new-additions-on-national-signing-day",
+    "JMU signing announcement",
+  ],
 ];
 export const pathFor = (p: string[]) =>
   "players/" + p[0].toLowerCase().replace(" ", "-");
