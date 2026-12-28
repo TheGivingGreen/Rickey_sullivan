@@ -1,4 +1,4 @@
-:HL["/Rickey_sullivan/_next/static/css/7fbb7e1d602cc857.css","style"]
+:HL["/Rickey_sullivan/_next/static/css/4aa1541c79399ccb.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"oc","k":"players/miraya-lurie","s":["_not-found","_global-error"]},"h":96,"c":"$Q2"}]]
-0:{"b":"VabiV8A5e4mOf9tOL1sS-","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"XNOtnrN6y8sNrW7Byf3H3","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
