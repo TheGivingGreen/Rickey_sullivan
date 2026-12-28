@@ -602,3 +602,4 @@ body:has(dialog[open]) {
     padding-top: 0;
   }
 }
+.family {border-top:1px solid #17171455;margin:2rem 0 1rem;padding-top:0.5rem}

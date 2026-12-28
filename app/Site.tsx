@@ -380,6 +380,15 @@ export default function Site({
               <h2>{p[4]}</h2>
               <p>{p[5]}</p>
               <p>{p[6]}</p>
+              {p[2] === "rachel" && (
+                <aside className="family">
+                  <small>Two generations</small>
+                  <h3>The Kuehn family</h3>
+                  <p>Brenda Corrie Kuehn introduced Rachel and her brothers to golf. Rickey has worked with Rachel, Brenda and one of Rachel’s brothers.</p>
+                  <p>Brenda won the 1986 ACC individual championship for Wake Forest. The university inducted her into its Sports Hall of Fame in 1999, and the Carolinas Golf Hall of Fame selected her for its Class of 2027.</p>
+                  <a className="pill" href="https://carolinasgolf.org/news/brenda-kuehn-and-todd-white-named-to-carolinas-golf-hall-of-fame-class-of-2027" target="_blank" rel="noreferrer">Brenda’s Hall of Fame selection ↗</a>
+                </aside>
+              )}
               <a className="pill" href={p[7]} target="_blank" rel="noreferrer">
                 {p[8]} ↗
               </a>
