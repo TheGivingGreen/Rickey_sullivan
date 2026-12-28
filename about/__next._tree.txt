@@ -1,0 +1,4 @@
+:HL["/Rickey_sullivan/_next/static/css/119a3224c67d03fb.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"slug","t":"oc","k":"about","s":["_not-found","_global-error"]},"h":96,"c":"$Q2"}]]
+0:{"b":"dRAQD0-r6JUF8Cb3zL1lp","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
