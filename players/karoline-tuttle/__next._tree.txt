@@ -1,4 +1,4 @@
 :HL["/Rickey_sullivan/_next/static/css/6df6c1fb17ab9b71.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"oc","k":"players/karoline-tuttle","s":["_not-found","_global-error"]},"h":96,"c":"$Q2"}]]
-0:{"b":"qw13iv0JSLvgFnwpHrjpA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"yRTw-CqtD44j2w0Lm-mVw","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
