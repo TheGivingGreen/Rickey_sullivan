@@ -3,6 +3,8 @@ import { useState, useEffect, useRef, useLayoutEffect } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { nav, labels, players, pathFor, routes } from "./data";
+import Photos from "./Photos";
+const ordered=[...players].sort((a,b)=>a[0].split(" ").pop()!.localeCompare(b[0].split(" ").pop()!));
 const story = [
   [
     "1991",
@@ -217,9 +219,10 @@ export default function Site({
       ▶　Play Film
     </button>
   );
+  const display=home?["Jensen Castle","Brendon de Jonge","Rachel Kuehn","Kevin Kisner"].map(name=>players.find(a=>a[0]===name)!):ordered;
   const cards = (
     <div className="cards">
-      {players
+      {display
         .filter((a) =>
           [...a.slice(0, 2), a[4]].join(" ").toLowerCase().includes(query.toLowerCase()),
         )
@@ -335,7 +338,7 @@ export default function Site({
               </>
             )}
             {cards}
-            {home && link("players", "Explore the archive ↗")}
+            {home && link("players", "All 20 players ↗")}
           </section>
         )}
         {page === "about" && (
@@ -389,15 +392,12 @@ export default function Site({
                   <a className="pill" href="https://carolinasgolf.org/news/brenda-kuehn-and-todd-white-named-to-carolinas-golf-hall-of-fame-class-of-2027" target="_blank" rel="noreferrer">Brenda’s Hall of Fame selection ↗</a>
                 </aside>
               )}
-              <a className="pill" href={p[7]} target="_blank" rel="noreferrer">
+              {p[7] && <a className="pill" href={p[7]} target="_blank" rel="noreferrer">
                 {p[8]} ↗
-              </a>
+              </a>}
             </div>
-            <div>
-              {img(p[2], p[0])}
-              <small>{p[3]}{p[2] !== "miraya" && " / @rickey_sullivan"}</small>
-              {link(pathFor(players[(profile + 1) % players.length]), "Next player →")}
-            </div>
+            <Photos key={p[0]} name={p[0]} base={base} assets={assets}/>
+            {link(pathFor(ordered[(ordered.indexOf(p)+1)%ordered.length]), "Next player →")}
           </section>
         )}
         {(home || page === "instruction") && (
