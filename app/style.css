@@ -269,16 +269,17 @@ figure {
   padding: 4vh 0;
   border-top: 1px solid;
 }
+.instruction img {max-height:none;height:auto;display:block}
 .instruction svg {
   position: absolute;
-  inset: 15% 0;
+  inset: 0;height:100%;
   width: 100%;
   animation: draw 4s ease-in-out infinite;
 }
 @keyframes draw {
   0%,
   10% {
-    stroke-dashoffset: 550;
+    stroke-dashoffset: 1;
   }
   70%,
   100% {

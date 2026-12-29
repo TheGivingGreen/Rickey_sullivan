@@ -453,15 +453,15 @@ export default function Site({
                 home ? "lesson" : "ellen",
                 home ? "Rickey observing a swing" : "Ellen Yu rehearsing",
               )}
-              <svg viewBox="0 0 500 240" aria-hidden="true">
+              {!home && <svg viewBox="0 0 724 938" aria-hidden="true">
                 <path
-                  d="M15 228 Q170 12 475 43"
+                  d="M230 732 Q449 733 685 481"
                   fill="none"
                   stroke="#ff6200"
                   strokeWidth="2"
-                  strokeDasharray="550"
+                  pathLength="1" strokeDasharray="1" strokeLinecap="round" vectorEffect="non-scaling-stroke"
                 />
-              </svg>
+              </svg>}
             </figure>
           </section>
         )}
