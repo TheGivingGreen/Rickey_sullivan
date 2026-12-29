@@ -1,0 +1,4 @@
+:HL["/Rickey_sullivan/_next/static/css/cc6621f60756d05e.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"slug","t":"oc","k":"players/james-rhodes","s":["_not-found","_global-error"]},"h":96,"c":"$Q2"}]]
+0:{"b":"uyOf2kGiq7GoLvekr3yJY","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
