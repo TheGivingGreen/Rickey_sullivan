@@ -455,7 +455,7 @@ export default function Site({
               )}
               {!home && <svg viewBox="0 0 724 938" aria-hidden="true">
                 <path
-                  d="M230 732 Q449 733 685 481"
+                  d="M230 732 C430 701 602 700 722 729"
                   fill="none"
                   stroke="#ff6200"
                   strokeWidth="2"
@@ -608,7 +608,8 @@ export default function Site({
               key={frame}
               style={{ animationPlayState: pause ? "paused" : "running" }}
             >
-              {img(frames[frame][0], frames[frame][1])}
+              <img className="backdrop" alt="" src={assets[frames[frame][0]] || base + "/" + frames[frame][0] + ".webp"} />
+              {img(frames[frame][0], frames[frame][1], "still")}
               <h2>{frames[frame][1]}</h2>
             </div>
             <div className="controls">
