@@ -304,9 +304,7 @@ export default function Site({
                 <small>01 / The Teacher</small>
                 <h2>At the Ranch</h2>
                 <p>
-                  Before there was a teaching bay, there was a stretch of ground
-                  in Awendaw. Rickey Sullivan was the first head professional at
-                  Bulls Bay. He’s been watching swings here since 2000.
+                  Rickey Sullivan was the first head professional at Bulls Bay. He’s been watching swings here since 2000, when the Awendaw club didn’t have a teaching bay yet.
                 </p>
                 {link("about", "Meet Rickey ↗")}
               </div>
@@ -420,9 +418,7 @@ export default function Site({
               {home ? <h2>Inside a Lesson</h2> : title("Inside a", "Lesson")}
               <h3>Half speed</h3>
               <p>
-                How slowly can you make the change and still hit the ball? In a
-                lesson with Ellen Yu, Rickey shows why an advanced player might
-                spend time rehearsing at half speed.
+                In a lesson with Ellen Yu, Rickey shows why an advanced player might spend time rehearsing at half speed.
               </p>
               {home ? (
                 link("instruction", "See the lesson ↗")
@@ -452,8 +448,8 @@ export default function Site({
                   <p key={active} className="fade">
                     {
                       [
-                        "Bring the shot that keeps showing up under pressure. Start with its flight, then look at the movement behind it.",
-                        "Choose a landing spot and try reaching it with different clubs. Watch how much of the shot happens after the first bounce.",
+                        "Start with the shot you keep hitting under pressure. Look at the ball’s flight first, then at the swing movement behind it.",
+                        "Pick a spot for the ball to land and try getting it there with different clubs. Watch what the ball does after the first bounce.",
                         "Take the work onto the course. Pick a target, choose a club and see what changes when the lie is uneven.",
                       ][active]
                     }
@@ -488,13 +484,11 @@ export default function Site({
                 cover, then step outside to see what the ball does in the wind.
               </p>
               {home ? (
-                link("the-ranch", "Explore The Ranch ↗")
+                link("the-ranch", "See The Ranch ↗")
               ) : (
                 <>
                   <p>
-                    The Ranch opened in 2008. Practice areas support full swing,
-                    putting and short game work. Bulls Bay is a private club.
-                    Confirm your appointment and access before traveling.
+                    The Ranch opened in 2008. You can practice your full swing, putting and short game here. Bulls Bay is a private club. Confirm your appointment and access before traveling.
                   </p>
                   <h3>995 Bulls Bay Drive</h3>
                   <p>Awendaw, SC 29429</p>
@@ -522,8 +516,7 @@ export default function Site({
                 to visit Awendaw.
               </p>
               <p>
-                Preview. This form creates a local draft only. Nothing
-                is sent.
+                Preview. This form only makes a draft on your device. Nothing is sent.
               </p>
             </div>
             <form
@@ -531,7 +524,7 @@ export default function Site({
                 e.preventDefault();
                 save(
                   Array.from(new FormData(e.currentTarget).entries())
-                    .map(([k, v]) => k + " — " + v)
+                    .map(([k, v]) => k + ": " + v)
                     .join("\n"),
                 );
               }}
