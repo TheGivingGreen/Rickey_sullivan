@@ -622,4 +622,6 @@ body:has(dialog[open]) {
 @media(max-width:720px){
 .profile h1{font-size:16vw}.profile h2{font-size:10vw}.profile>div:first-child{display:contents}.profile{gap:14px}.profile h1{order:-1}.profile>div:first-child>.pill:first-child{order:-3;align-self:flex-start}.profile>div:first-child>small{order:-2}.photos{order:-1}.profile>.pill{align-self:flex-start}
 }
-section img[alt="London Fitzgerald"]{background:#e5e3de;object-fit:contain;padding:4%}
+section img[alt="London Fitzgerald"]{background:var(--course) center/100% 100% no-repeat;object-fit:contain;padding:4%;aspect-ratio:4/5}
+.photos img[alt="London Fitzgerald"]{width:auto;max-width:100%;margin:auto;object-position:bottom}
+.photos dialog img[alt="London Fitzgerald"]{padding:min(3vw,3vh);height:min(74dvh,115vw)}

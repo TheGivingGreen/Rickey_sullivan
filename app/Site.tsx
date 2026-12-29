@@ -273,7 +273,7 @@ export default function Site({
           {menu ? "Close" : "Menu"}
         </button>
       </header>
-      <main key={page} ref={root} tabIndex={-1}>
+      <main style={{"--course": "url(" + (assets["london-course"] || base + "/london-course.webp") + ")"} as React.CSSProperties} key={page} ref={root} tabIndex={-1}>
         {home && (
           <>
             <div className="hero">
