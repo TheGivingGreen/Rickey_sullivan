@@ -207,6 +207,15 @@ export default function Site({
       ))}
     </h1>
   );
+  const screen = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const player = screen.current;
+    const onExit = () => {
+      if (!document.fullscreenElement && dialog.current?.open) dialog.current.close();
+    };
+    player?.addEventListener("fullscreenchange", onExit);
+    return () => player?.removeEventListener("fullscreenchange", onExit);
+  }, []);
   const film = (
     <button
       className="pill"
@@ -214,6 +223,10 @@ export default function Site({
         show(0);
         stop(false);
         dialog.current?.showModal();
+        // Keep the edge-to-edge dialog when fullscreen is unavailable.
+        if (document.fullscreenEnabled && !document.fullscreenElement) {
+          screen.current?.requestFullscreen?.({ navigationUI: "hide" }).catch(() => {});
+        }
       }}
     >
       ▶　Play Film
@@ -600,7 +613,13 @@ export default function Site({
           </div>
         </footer>
       </main>
-      <dialog ref={dialog} onClose={() => show(-1)}>
+      <dialog className="cinema" ref={dialog} aria-label="Rickey Sullivan film" onClose={() => {
+        show(-1);
+        if (document.fullscreenElement === screen.current && screen.current) {
+          document.exitFullscreen().catch(() => {});
+        }
+      }}>
+        <div ref={screen} className="film-screen">
         {frame >= 0 && (
           <>
             <div
@@ -628,6 +647,7 @@ export default function Site({
             </div>
           </>
         )}
+        </div>
       </dialog>
     </>
   );
