@@ -231,7 +231,7 @@ export const players = [
     "London Fitzgerald • Follow-through",
     "From Pinehurst to Daytona",
     "London captained the Pinecrest High School girls’ golf team in Pinehurst, North Carolina. She works with Rickey on her swing at The Ranch.",
-    "She signed with Daytona State College on a full scholarship to play for the Falcons.",
+    "She signed to play golf at Daytona State College.",
     "",
     "Photo source",
   ],
