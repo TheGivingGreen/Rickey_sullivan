@@ -161,7 +161,7 @@ export const players = [
   [
     "Caulder Moore",
     "South Carolina",
-    "archive-16",
+    "caulder-moore",
     "South Carolina",
     "A closing 70",
     "Caulder earned six varsity letters at Wando High School before joining South Carolina.",
@@ -227,8 +227,8 @@ export const players = [
   [
     "London Fitzgerald",
     "Daytona State signee",
-    "london",
-    "Daytona State signing graphic",
+    "london-finish",
+    "London Fitzgerald • Follow-through",
     "From Pinehurst to Daytona",
     "London captained the Pinecrest High School girls’ golf team in Pinehurst, North Carolina. She works with Rickey on her swing at The Ranch.",
     "She signed with Daytona State College on a full scholarship to play for the Falcons.",
