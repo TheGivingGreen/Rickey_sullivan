@@ -29,11 +29,11 @@ const story = [
 ];
 const frames = [
   ["hero", "Awendaw, South Carolina"],
-  ["bay", "A lesson at The Ranch"],
-  ["ellen", "Ellen Yu  /  Half speed"],
-  ["rachel", "Rachel Kuehn  /  Pelican"],
-  ["amanda", "Amanda Sambach  /  The invitation"],
-  ["clock", "Rickey Sullivan."],
+  ["bay", "The Ranch at Bulls Bay"],
+  ["ellen", "Ellen Yu"],
+  ["rachel", "Rachel Kuehn"],
+  ["amanda", "Amanda Sambach"],
+  ["clock", "Rickey Sullivan"],
 ];
 export default function Site({
   initial = "",
@@ -605,10 +605,10 @@ export default function Site({
           <>
             <div
               className="shot"
+              data-photo={frames[frame][0]}
               key={frame}
               style={{ animationPlayState: pause ? "paused" : "running" }}
             >
-              <img className="backdrop" alt="" src={assets[frames[frame][0]] || base + "/" + frames[frame][0] + ".webp"} />
               {img(frames[frame][0], frames[frame][1], "still")}
               <h2>{frames[frame][1]}</h2>
             </div>

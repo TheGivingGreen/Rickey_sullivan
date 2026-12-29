@@ -625,9 +625,19 @@ body:has(dialog[open]) {
 section img[alt="London Fitzgerald"]{background:var(--course) center/100% 100% no-repeat;object-fit:contain;padding:4%;aspect-ratio:4/5}
 .photos img[alt="London Fitzgerald"]{width:auto;max-width:100%;margin:auto;object-position:bottom}
 .photos dialog img[alt="London Fitzgerald"]{padding:min(3vw,3vh);height:min(74dvh,115vw)}
-.shot img.backdrop{inset:0;filter:blur(24px) brightness(.32);scale:1.12}
-.shot:after{display:none}
-.shot img.still{inset:clamp(74px,10vh,100px) 0 auto;height:calc(100% - clamp(74px,10vh,100px) - 18%);object-fit:contain;object-position:center;animation:none;filter:none}
-.shot h2{font-size:min(5vw,5vh);bottom:4%;margin:0}
-.controls{position:relative;z-index:2;padding:12px;gap:6px}
-@media(max-height:500px){.shot img.still{top:60px;height:calc(100% - 60px - 16%)}.controls{padding:5px}}
+.shot img.still{inset:0;width:100%;height:100%;object-fit:cover;animation:zoom 3.2s linear both;animation-play-state:inherit;object-position:var(--focus);transform-origin:var(--focus)}
+.shot[data-photo="bay"]{--focus:46% 0%}
+.shot[data-photo="hero"]{--focus:77% 18%}
+.shot[data-photo="ellen"]{--focus:50% 21%}
+.shot[data-photo="rachel"]{--focus:21% 22%}
+.shot[data-photo="amanda"]{--focus:60% 40%}
+.shot[data-photo="clock"]{--focus:46% 37%}
+.shot:after{background:linear-gradient(transparent 57%,#000b)}
+.shot h2{font-size:min(5.5vw,8vh);bottom:4%;margin:0;max-width:66%}
+.controls{position:absolute;bottom:3%;right:3%;padding:8px;gap:8px}
+.controls .pill{background:#151410af;color:white;border-color:#fff8}
+@media(max-width:1050px),(max-aspect-ratio:1/1){
+.shot h2{bottom:82px;max-width:90%;font-size:min(9vw,7vh)}
+.controls{left:0;right:0;justify-content:center;bottom:10px}
+}
+.shot{animation:none}
